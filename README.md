@@ -6,9 +6,8 @@ An end-to-end data analytics project exploring customer shopping patterns, purch
 
 ## 📊 Dashboard Preview
 
-![Tableau Dashboard](images/tableau_dashboard.png)
+![Customer Behavior Dashboard](customer_behavior_dashboard.png)
 
-*Interactive dashboard built with Tableau.*
 
 ## 🔄 Project Workflow
 
